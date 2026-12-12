@@ -1,16 +1,38 @@
 <resources>
     <string name="app_name">Dictionary</string>
-    <string name="title_activity_login">LoginActivity</string>
-    <string name="prompt_email">Email</string>
-    <string name="prompt_password">Password</string>
-    <string name="action_sign_in">Sign in or register</string>
-    <string name="action_sign_in_short">Sign in</string>
-    <string name="welcome">"Welcome !"</string>
-    <string name="invalid_username">Not a valid username</string>
-    <string name="invalid_password">Password must be >5 characters</string>
-    <string name="login_failed">"Login failed"</string>
-    <string name="title_activity_mactivity">MActivity</string>
-    <string name="title_home">Home</string>
-    <string name="title_dashboard">Dashboard</string>
-    <string name="title_notifications">Notifications</string>
+    <string name="subtitle">English → Uzbek · %s words</string>
+    <string name="search_hint">Search in English or Uzbek</string>
+    <string name="clear">Clear</string>
+    <string name="favorites">Favorites</string>
+    <string name="about">About</string>
+    <string name="back">Back</string>
+    <string name="listen">Listen</string>
+    <string name="add_favorite">Add to favorites</string>
+    <string name="remove_favorite">Remove from favorites</string>
+    <string name="share">Share</string>
+
+    <string name="nothing_found_title">Nothing found</string>
+    <string name="nothing_found_text">No word starts with “%s”.</string>
+    <string name="no_favorites_title">No favorites yet</string>
+    <string name="no_favorites_text">Tap the star next to a word to keep it here.</string>
+    <plurals name="word_count">
+        <item quantity="one">%d word</item>
+        <item quantity="other">%d words</item>
+    </plurals>
+
+    <string name="translation">Uzbek</string>
+    <string name="similar_words">Similar words</string>
+    <string name="speech_unavailable">Speech is not available on this device</string>
+
+    <string name="version">Version %s</string>
+    <string name="about_text">An offline English–Uzbek dictionary with %s words, transcription and pronunciation.</string>
+    <string name="developer">Developer</string>
+    <string name="my_name">Bahrom Primqulov</string>
+    <string name="developer_text">Android developer. This app was built as a study project at GITA Academy.</string>
+    <string name="academy">GITA Academy</string>
+    <string name="academy_text">The programming academy where this app was made.</string>
+    <string name="telegram">Telegram</string>
+    <string name="github">GitHub</string>
+    <string name="instagram">Instagram</string>
+    <string name="youtube">YouTube</string>
 </resources>

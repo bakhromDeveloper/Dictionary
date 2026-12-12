@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "uz.gita.dictionary"
+    namespace = "uz.bakhrom.dictionary"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "uz.gita.dictionary"
+        applicationId = "uz.bakhrom.dictionary"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
